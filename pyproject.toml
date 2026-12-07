@@ -1,6 +1,6 @@
 [project]
 name = "nvda-ip-info"
-version = "1.0.0"
+version = "1.0.1"
 description = "NVDA add-on to fetch and announce public IP information."
 readme = "readme.md"
 requires-python = ">=3.11"

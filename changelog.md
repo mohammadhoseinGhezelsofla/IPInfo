@@ -1,3 +1,7 @@
+## Version 1.0.1
+
+- Changed the default keyboard shortcut from `NVDA+Shift+I` to `NVDA+Alt+I` to avoid conflicting with NVDA's built-in Magnifier gesture.
+
 ## Version 1.0.0
 
 - Initial release of IP Info for NVDA.

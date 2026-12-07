@@ -123,5 +123,5 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
     # Assign gesture
     __gestures = {
-        "kb:NVDA+Shift+I": "getIpInfo",
+        "kb:NVDA+Alt+I": "getIpInfo",
     }

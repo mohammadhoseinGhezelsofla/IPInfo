@@ -10,16 +10,13 @@ addon_info = AddonInfo(
 	addon_summary=_("IP Info"),
 	# Translators: Long description to be shown for this add-on on add-on information from add-on store
 	addon_description=_(
-		"""This add-on allows you to get information about your public IP address (such as country, city, ISP, and more) by pressing NVDA+Shift+I."""
+		"""This add-on allows you to get information about your public IP address (such as country, city, ISP, and more) by pressing NVDA+Alt+I."""
 	),
-	addon_version="1.0.0",
+	addon_version="1.0.1",
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_(
-		"""Initial release:
-- Fetch and announce public IP information with NVDA+Shift+I (press again to cancel).
-- Configurable fields (IP address, country, country code, region, city, ZIP, ISP, organization, AS, latitude, longitude, timezone) in NVDA Settings.
-- Option to display results in a browsable message window.
-- Respects system proxy settings and plays progress beeps while fetching."""
+		"""Version 1.0.1:
+- Changed the default shortcut from NVDA+Shift+I to NVDA+Alt+I to avoid conflicting with NVDA's built-in Magnifier gesture."""
 	),
 	addon_author="Mohammadhosein Ghezelsofla <mohammadhosein.ghezelsofla@gmail.com>",
 	addon_url="https://github.com/mohammadhoseinGhezelsofla/IPInfo",
